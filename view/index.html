@@ -4,14 +4,24 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Home</title>
-  <link rel="stylesheet" href="/style.css"> <!-- mula sa public folder -->
+  <link rel="stylesheet" href="/css/style.css">
+  <script src="/js/main.js" defer></script>
 </head>
 <body>
+  <nav>
+    <ul>
+      <li><a href="/">Home</a></li>
+      <li><a href="/about">About</a></li>
+      <li><a href="/portfolio">Portfolio</a></li>
+      <li><a href="/contact">Contact</a></li>
+    </ul>
+  </nav>
+
   <div class="background">
     <div class="card">
       <h1>Welcome!</h1>
-      <p>This is my home page.</p>
-      <button>Click Me</button>
+      <p class="quote">Click the button for a motivational quote.</p>
+      <button onclick="changeQuote()">New Quote</button>
     </div>
   </div>
 </body>
